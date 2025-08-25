@@ -43,7 +43,7 @@ jobs:
           jupyter nbconvert --to html --ExecutePreprocessor.kernel_name=python3 --output-dir=_build/html --no-input Research_questions.ipynb
 
       - name: Upload artifact
-        uses: actions/upload-pages-artifact@v3
+        uses: actions/upload-pages-artifact@v4
         with:
           path: src/_build/html
 
